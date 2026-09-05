@@ -1,0 +1,26 @@
+# This repository must never carry anything operational. The window's real
+# source lives elsewhere and privately; these patterns exist so a stray copy
+# can't be committed by accident. It is a README with images.
+
+# Source, in case a checkout of the real build is ever copied in here
+src/
+dist/
+node_modules/
+*.tsx
+*.ts
+*.jsx
+*.mjs
+*.css
+*.html
+package.json
+package-lock.json
+vite.config.*
+tsconfig*.json
+
+# Env and config
+.env
+.env.*
+scripts/deploy.env
+
+# macOS
+.DS_Store
