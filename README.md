@@ -51,15 +51,11 @@ private.
 Two numbers run the page, and keeping them apart is the whole idea.
 
 ```
-                    ┌──────────────────────────────────────────┐
-  the blind ───────►│  the cabin   every surface, mixed in oklab │
-  (--shade)         │              day → dusk → night            │
-                    │                                            │
-      WINDOW        │                                            │
-                    │                                            │
-  the sun ─────────►│  the sky     Boston's real solar elevation │
-  (--sun)           │              the view is whatever it is there │
-                    └──────────────────────────────────────────┘
+  the blind ──►  the cabin   every surface, mixed in oklab, day → dusk → night
+  (--shade)
+
+  the sun ────►  the sky     Boston's real solar elevation, the view as it is there
+  (--sun)
 ```
 
 **The blind** darkens the cabin as you drag it, because covering a window
