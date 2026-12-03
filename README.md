@@ -40,7 +40,7 @@ private.
 
 </div>
 
-## How it works
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bolt-dark.png"><img src="assets/icon-bolt-light.png" width="22" align="top" alt=""></picture> &nbsp;How it works
 
 Two numbers run the page, and keeping them apart is the whole idea.
 
@@ -62,7 +62,7 @@ They were one number once, so the only way to reach a night sky was to pull the
 blind down over it — at 8pm the window showed noon. Splitting them fixed that
 and deleted a whole class of contrast bug with it.
 
-## The mechanism
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bars-dark.png"><img src="assets/icon-bars-light.png" width="22" align="top" alt=""></picture> &nbsp;The mechanism
 
 The shade is a real slider. It rests on three measured detents, gives a little
 past its stops the way a blind has travel in its track, and a flick throws it
