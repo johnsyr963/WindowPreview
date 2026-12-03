@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Window — a cabin window from day into night">
+<img src="assets/window-dusk.png" width="88" alt="Window">
+
+# Window
 
 **A cabin window whose shade drags the page from day into night.**
 
@@ -17,8 +19,6 @@ hand moves — over the real sun above **Boston**.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
 <div align="center">
 
 Window is a personal single-page site. This is a preview of what it does and
@@ -28,8 +28,6 @@ private.
 **One page** · **one interaction** · zero animation libraries
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -42,9 +40,7 @@ private.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-zap.png" width="22" align="top"> &nbsp;How it works
+## How it works
 
 Two numbers run the page, and keeping them apart is the whole idea.
 
@@ -66,9 +62,7 @@ They were one number once, so the only way to reach a night sky was to pull the
 blind down over it — at 8pm the window showed noon. Splitting them fixed that
 and deleted a whole class of contrast bug with it.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-sliders.png" width="22" align="top"> &nbsp;The mechanism
+## The mechanism
 
 The shade is a real slider. It rests on three measured detents, gives a little
 past its stops the way a blind has travel in its track, and a flick throws it
@@ -93,8 +87,6 @@ Beneath it, a flight plan — school and work as a route, from Latakia to Boston
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png"><img alt="Trippixn" src="assets/mark-light.png" width="30"></picture>
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Window is a personal site. This repository is a preview — the full source, its assets and its configuration are not published.</sub>
 
