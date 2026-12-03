@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="assets/window-dusk.png" width="88" alt="Window">
+<img src="assets/window-dusk.png" width="110" alt="Window">
 
 # Window
 
 **A cabin window whose shade drags the page from day into night.**
+
+<img src="assets/shade.gif" width="100%" alt="Dragging the shade down: the window closes and the whole page goes from day to night, then back">
 
 Pull the blind and the whole page follows it, scrubbed continuously as your
 hand moves — over the real sun above **Boston**.
@@ -21,22 +23,22 @@ hand moves — over the real sun above **Boston**.
 
 <div align="center">
 
-Window is a personal single-page site. This is a preview of what it does and
-how it's put together — the full source, its assets and its configuration stay
-private.
+This repo is a preview: what Window does and how it's put together. The code is private.
 
-**One page** · **one interaction** · zero animation libraries
+**One page** · **one interaction** · **three detents** · zero animation libraries
 
 </div>
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-play-dark.png"><img src="assets/icon-play-light.png" width="22" align="top" alt=""></picture> &nbsp;See it in action
+
 <div align="center">
 
-|  |  |  |
-|:-:|:-:|:-:|
-| <img src="assets/window-day.png" width="250"> | <img src="assets/window-dusk.png" width="250"> | <img src="assets/window-night.png" width="250"> |
-| **Midday** — the sun high over a deck of cloud | **Sunset** — the blind drawn to a sliver, the horizon compressed and orange | **Night** — a moon and stars, the cabin dark |
+|  |  |
+|:-:|:-:|
+| <img src="assets/detents.gif" width="380" alt="Arrow keys walking the shade through its stops at sunset"> | <img src="assets/sky.gif" width="380" alt="The view through the window across one day over Boston"> |
+| **Three stops.** Arrow keys walk the shade open, ajar, closed and back. | **The real sky.** Boston's actual sun, from before dawn through to night. |
 
-*The same window at three times over Boston. Not a theme toggle: the sky is a continuous function of where the real sun is, and the cabin a continuous function of where the blind sits.*
+*Not a theme toggle: the sky follows where the real sun is, and the cabin follows where the shade sits.*
 
 </div>
 
